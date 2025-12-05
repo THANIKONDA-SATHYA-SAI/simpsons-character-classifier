@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large datasets (DO NOT UPLOAD FULL DATA)
+data/simpsons-dataset/
+data/unseen/
+
+# Large models if needed (optional)
+# exports/*.h5
+# exports/*.keras
+
+# Logs
+*.log
+
